@@ -1,0 +1,5 @@
+# Required code owners for pull requests (used with branch protection:
+# "Require a pull request before merging" + "Require review from Code Owners").
+#
+# Owner: GitHub @reggiebaraza (reggiebaraza@gmail.com). CODEOWNERS uses @username only.
+* @reggiebaraza
